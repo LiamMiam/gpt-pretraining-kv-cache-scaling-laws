@@ -2,12 +2,12 @@
 
 > Course project from **Multimodal Intelligent System Design (MISD)**, The University of Tokyo, School of Engineering (Fall 2026), done during my exchange from INSA Lyon.
 >
-> **What is in this repository:** my report and my results. The assignment's starter code, tests and data pipeline were provided by the course and are **not** published here; I implemented the core components described below inside that framework and ran all experiments myself.
+> **What is in this repository:** my report and my results. The assignment's starter code, tests and data pipeline were provided by the course and are **not** published here; The missing components were coded with heavy help from AI coding assistants; my own work was mainly running the experiments, designing the ablations, analysing the results and writing the report.
 
 ## Summary
-I implemented and trained a family of small **GPT language models** on TinyStories on my laptop GPU (RTX 3060, 6 GB, bfloat16), then studied inference efficiency, scaling laws and training stability.
+I trained a family of small **GPT language models** on TinyStories on my laptop GPU (RTX 3060, 6 GB, bfloat16), then studied inference efficiency, scaling laws and training stability.
 
-**Components I implemented:** the **KV cache**, causal self-attention with RoPE offsets, temperature / **top-k / top-p** sampling, generation, training-FLOPs estimation (C ≈ 6ND) and **power-law fitting** in log-log space. All course tests pass.
+**Components completed in the course framework:** the **KV cache**, causal self-attention with RoPE offsets, temperature / **top-k / top-p** sampling, generation, training-FLOPs estimation (C ≈ 6ND) and **power-law fitting** in log-log space. All course tests pass.
 
 ## Results
 **Base model** (13.8M parameters): validation loss **1.523** after 100M tokens (21.5 min).
